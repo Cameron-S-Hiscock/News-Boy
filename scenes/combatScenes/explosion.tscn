@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bu2mlami26wm7"]
+
+[ext_resource type="Texture2D" uid="uid://gfv43e6ojqc5" path="res://assets/sprites/combatSprites/explode.png" id="1_j1hq4"]
+
+[node name="explosion" type="Sprite2D" unique_id=970707506]
+visible = false
+texture = ExtResource("1_j1hq4")

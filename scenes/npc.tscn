@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://cvs31geg0ck8w"]
+
+[ext_resource type="Script" uid="uid://bj55ovxr0eym0" path="res://scripts/npcScripts/npc.gd" id="1_abqhh"]
+[ext_resource type="Texture2D" uid="uid://c5wkkdfru4m1e" path="res://icon.svg" id="1_nh2m4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_abqhh"]
+size = Vector2(118, 118)
+
+[node name="npc" type="RigidBody2D" unique_id=1426952181]
+collision_layer = 30
+collision_mask = 30
+gravity_scale = 0.0
+lock_rotation = true
+freeze = true
+script = ExtResource("1_abqhh")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=388337491]
+position = Vector2(0, -1)
+texture = ExtResource("1_nh2m4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2024675203]
+position = Vector2(0, -1)
+shape = SubResource("RectangleShape2D_abqhh")
+
+[node name="dialogue" type="Label" parent="." unique_id=1116619424]
+offset_left = -62.0
+offset_top = -135.0
+offset_right = 58.0
+offset_bottom = -75.0

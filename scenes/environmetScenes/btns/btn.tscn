@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://byd71p2bxosj3"]
+
+[ext_resource type="Script" uid="uid://tnvobo5xwf5j" path="res://scripts/menuScripts/btn.gd" id="1_3wxyt"]
+[ext_resource type="Texture2D" uid="uid://csvbs4dwj8b44" path="res://assets/sprites/menuSprites/btnBlank.png" id="1_rnkc4"]
+
+[node name="Button" type="Button" unique_id=1852749356]
+offset_right = 8.0
+offset_bottom = 8.0
+icon = ExtResource("1_rnkc4")
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("1_3wxyt")

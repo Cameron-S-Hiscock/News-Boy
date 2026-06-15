@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bnsux80wywd4h"]
+
+[ext_resource type="Texture2D" uid="uid://b3y5glqc6q8r" path="res://assets/sprites/environmentSprites/groundSprSheet.png" id="1_pybca"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mi8v4"]
+texture = ExtResource("1_pybca")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+
+[sub_resource type="TileSet" id="TileSet_lmksl"]
+tile_size = Vector2i(32, 32)
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_mi8v4")
+
+[node name="ground" type="TileMapLayer" unique_id=1369083557]
+tile_set = SubResource("TileSet_lmksl")
